@@ -1,0 +1,22 @@
+body[data-tone="Cobalt"]{--g:#76c5ff;--e:#2e425f;--p:#111e35;--m:#a6bdd9;--bg:#061126;--pane:#192d4c;--soft:#153962;--ink:#06182f}
+body[data-tone="Ember"]{--g:#ffab63;--e:#483532;--p:#221c20;--m:#d6bcb4;--bg:#120f13;--pane:#362931;--soft:#4b2a20;--ink:#271102}
+body[data-tone="Iris"]{--g:#c2a0ff;--e:#3e355b;--p:#1d1930;--m:#c7bed9;--bg:#0e0b1b;--pane:#302849;--soft:#39295a;--ink:#1a1030}
+body[data-tone]{background:var(--bg,#0a0d12)}
+body[data-tone] .logo path{stroke:var(--g)}
+body[data-tone] #ask{border-color:var(--g);box-shadow:0 4px 24px #09091699}
+body[data-tone] :is(button.on,.action,#count){background:var(--g);color:var(--ink,#06241d)}
+body[data-tone] :is(section,dialog,#suggest){background-color:var(--p)}
+body[data-tone] :is(.team,.rail button:not(.on),.fields button:not(.saved),#slipBtn,#prefs){background:var(--pane,#222936)}
+body[data-tone] :is(.answerCard,#intro,.focusCard){background:linear-gradient(118deg,var(--soft,#153831),var(--p) 85%);border-top:3px solid var(--g)}
+body[data-tone] :is(.tabs,.fields input,select,.chips button:not(.on)){background-color:var(--bg,#0d1119)}
+body[data-tone] :is(#positions,#sports) button.on{background:var(--soft,#17382f);color:var(--g);box-shadow:inset 0 -2px var(--g)}
+body[data-tone] td.main{background:var(--soft,#1d302f)}
+#customize,#tones,#comp{display:flex;align-items:center;gap:8px;flex-wrap:wrap}#customize{justify-content:space-between;border-bottom:1px solid var(--e);padding:10px 0}#tones button{padding:6px 10px;background:transparent;color:var(--m);font-size:13px}#tones i{display:inline-block;border-radius:50%;width:10px;height:10px;margin-right:6px}#tones button[aria-pressed=true]{color:white;box-shadow:inset 0 0 0 1px var(--g)}
+#cal{display:flex;gap:8px;align-items:center}#day{font-size:13px;padding:7px}#comp{margin-bottom:14px}#sync{color:var(--m);font-size:13px}
+#sync.warn{color:#ffcb7c}#matchesEmpty{padding:16px;color:#ffd28d}
+#nav{padding:14px 0}#compareRows{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px;margin-top:16px}#compareRows button{padding:20px;text-align:left;font-size:18px;background:var(--pane,#222936)}
+@media(max-width:660px){#tones button{padding:6px}#tones{gap:3px}#customize{justify-content:center}#comp button{font-size:12px}#cal{flex-wrap:wrap}}
+@media(min-width:1850px){header .flex{min-height:min(12vw,380px)}}
+
+
+body[data-tone] #games .on small{color:var(--ink,#06241d)}body[data-tone] #games .on{box-shadow:none}body[data-tone] .tabs button.on{color:var(--ink,#06241d)}body[data-tone] #positions button.on,body[data-tone] #sports button.on{color:var(--g)}#ask{min-width:0}

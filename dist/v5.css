@@ -1,0 +1,36 @@
+header{position:relative;isolation:isolate;padding:0;background:#0a0f19;border-color:#346353}
+.mural{position:absolute;inset:0;display:flex;overflow:hidden;z-index:-1;background:#98ffd9}
+.mural i{flex:1;margin:0 1px;background-size:cover;transform:skew(-12deg);filter:saturate(1.18) contrast(1.12)}
+.mural i:first-child{margin-left:-25px}.mural i:last-child{margin-right:-25px}
+.mural:after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,#060a12 0%,#080e19bb 24%,#080c1722 68%,#07091844),radial-gradient(#06091225 .7px,transparent 1px);background-size:auto,4px 4px}
+header .flex{min-height:clamp(168px,13vw,230px);align-items:flex-end;padding-bottom:19px}
+.logo{filter:drop-shadow(1px 2px 3px #000);height:48px}
+.tools,.shopPrice,#prefs,#offer>button.shopPrice,#offer>button.selectedQuote,.prices button{display:flex;align-items:center;gap:9px;justify-content:center}
+.tools{height:48px}.tools button{white-space:nowrap;padding:0 12px;height:42px;background:#101722f7;border:1px solid #566174}
+#ask{position:relative;border:1px solid #78f4ca;background:#0b101bec;box-shadow:0 5px 24px #04071499,0 0 0 4px #42eeb51c;border-radius:14px;min-height:51px}
+#ask input{font-size:16px;outline:none}#ask:focus-within{box-shadow:0 0 0 4px #42eeb548}
+#suggest{position:absolute;top:calc(100% + 6px);left:0;right:0;background:#171e2c;border-radius:12px;padding:6px;box-shadow:0 16px 28px #0009}
+#suggest button{background:transparent;text-align:left;display:block;width:100%;padding:12px}
+.badge{display:inline-block;vertical-align:middle;width:34px;height:34px;flex:none;border-radius:8px;background-position:center;background-repeat:no-repeat}
+#prefs .badge{width:28px;height:28px}
+#shops{width:min(510px,95vw)}#shops p{color:#c1cada}
+#bookGrid{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin-bottom:12px}
+#bookGrid button{display:flex;align-items:center;justify-content:space-around;padding:8px 4px;font-size:18px}
+#bookGrid .badge{width:42px;height:42px}
+.picked,.prices .best{background:#13322c;color:var(--g);box-shadow:inset 0 0 0 1px #46dca5}
+#offer .shopPrice,#offer .selectedQuote{width:100%;font-size:15px}
+.prices button{font-size:12px;gap:7px}
+.focusCard{background:linear-gradient(115deg,#153831,#172136);padding:18px;border-radius:14px;margin:16px 0}
+.focusCard .chips{display:flex;gap:7px;flex-wrap:wrap;margin:12px 0}
+.answerCard{background:radial-gradient(circle at 95% 0,#56358988,transparent 55%),linear-gradient(135deg,#103931,#111b2a 65%);border-top:3px solid var(--g)}
+.answerCard h1{letter-spacing:-.035em}.answerCard button{color:#101426;background:#f8cd71}
+.spark{height:94px;display:flex;align-items:end;gap:clamp(3px,1vw,14px);margin:38px 0 0;max-width:740px}
+.spark span{flex:1;background:linear-gradient(#52eabe,#14968d);border-radius:6px 6px 1px 1px;font-size:13px;font-weight:bold;text-align:center;line-height:0;text-indent:0;padding-top:0;position:relative;color:transparent}
+.spark span:before{content:attr(data-value);position:absolute;top:-12px;left:0;right:0;color:white}
+.spark span:nth-child(3n+2){background:linear-gradient(#9d9bff,#6249c1)}.spark span:last-child{background:linear-gradient(#ffdb7c,#e69843)}
+#log table th:nth-child(3),#askLog table th:nth-child(3){color:var(--g)}
+@media(max-width:900px){header .flex{flex-wrap:wrap;min-height:196px;align-content:end;gap:8px;padding-bottom:12px}#ask{order:3;width:100%}.logo{font-size:21px}.tools{gap:4px}.tools button{padding:0 7px;font-size:13px}.mural i{flex:none;width:17%;margin:0 -0.6%;transform:skew(-7deg)}.mural i:nth-child(7),.mural i:nth-child(6){display:none}.mural i:last-child{flex:1}.mural i:first-child{margin-left:-12px}}
+@media(max-width:520px){.mural i{width:26%;margin:0 1px}.mural i:nth-child(5),.mural i:nth-child(8){display:none}.mural i:last-child{margin-right:0}.mural i:nth-child(4){flex:1;margin-right:-15px}#ask{gap:4px;padding-left:9px}#ask input{font-size:14px}.logo svg{width:27px}.spark span:before{font-size:10px}.tools button{padding:0 5px}#bookGrid{grid-template-columns:repeat(3,1fr)}}
+
+#odds{scroll-margin-top:360px}.mural i:nth-child(3){background-position:50% 14%}
+.spark span:after{content:attr(data-opp);position:absolute;bottom:-14px;left:0;right:0;color:#c2ccdb;font-weight:500;font-size:12px}.spark{margin-bottom:24px}.answerCard button{margin-top:15px}@media(max-width:520px){.spark span:after{font-size:9px}.spark{gap:4px}}

@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>StatRelay · Prop research</title>
+<link rel="stylesheet" href="style.css"><link rel="stylesheet" href="v4.css"><link rel="stylesheet" href="brands.css"><link rel="stylesheet" href="hd.css"><link rel="stylesheet" href="v5.css"><link rel="stylesheet" href="themes.css"></head><body>
+<header><div class="mural" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><div class="wrap flex">
+<div class="logo" id="home" role="button" tabindex="0"><svg width="38" height="38" viewBox="0 0 40 40" aria-hidden="true"><path d="M32 9H14a6 6 0 0 0 0 12h11a5 5 0 0 1 0 10H7" stroke="#48e6ac" stroke-width="6" fill="none" stroke-linecap="round"/><circle cx="31" cy="9" r="6" fill="#10141c"/><circle cx="31" cy="9" r="4" fill="#f4cd71"/></svg>Stat<span>Relay</span></div>
+<form id="ask"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></svg><input id="query" aria-label="Ask StatRelay" placeholder="Ask a question, e.g. Josh Allen yards last 5 games" autocomplete="off"><button class="action">Ask ↗</button><div id="suggest" hidden></div></form>
+<div class="tools"><button id="prefs">☆ Books</button><button id="slipBtn">Parlay <b id="count">0</b></button>
+</div></div></header>
+<main class="wrap"><div id="customize"><div id="cal"><select id="day" aria-label="Schedule date"></select><span id="sync"></span></div><div id="tones" aria-label="Color themes"></div></div>
+<div class="row top" id="nav"><div class="tabs" id="sports"></div><small id="scopeDate">Dec 27, 2026 · Snapshot · ET</small></div>
+<div id="hint" role="status" hidden></div>
+<div id="browse">
+<div id="odds" hidden>
+<section><div class="row"><h1>Odds</h1><small id="odCount"></small></div>
+<div class="tabs" id="osports"></div>
+<div class="fields row"><input type="search" id="oq" placeholder="Find a player or team" aria-label="Odds search"><select id="og" aria-label="Game"></select><select id="om" aria-label="Market"></select><select id="ob" aria-label="Book"></select></div>
+<div class="row"><div class="tabs" id="otype"></div><small>American odds · Select a price to save it</small></div>
+<div id="pricesGrid"></div><div class="row" id="opage"></div></section></div><div id="researchBoard">
+<div id="comp" hidden></div><div id="matchesEmpty" hidden></div><div class="rail"><button id="prev" aria-label="Earlier games">‹</button><div id="games"></div><button id="next" aria-label="Later games">›</button></div>
+<section class="finder">
+<div id="positions" class="tabs"></div>
+<div class="row fields"><input id="filter" placeholder="Find a player or team" type="search" aria-label="Player or team"><select id="market" aria-label="Market"></select><select id="book" aria-label="Sportsbook"></select><button id="starred">☆ Saved</button></div>
+<div class="row"><h2 id="heading"></h2><small id="scope"></small></div>
+<div id="players"></div><div class="row" id="pager"></div>
+</section></div></div>
+<div id="answerView" hidden></div><div id="player" hidden>
+<div class="row top"><button id="back">Back to players</button><small id="season"></small></div>
+<section id="intro"></section>
+<div class="columns">
+<section id="research"><div class="row"><div id="windows" class="tabs"></div><select id="venue" aria-label="Location"><option value="">All venues</option><option value="vs">Home</option><option value="@">Away</option></select></div>
+<div id="stats"></div><div id="plot"></div><div id="info"></div></section>
+<section id="linebox"><h2>Explore a line</h2><div class="tabs" id="sides"></div>
+<div class="row"><button id="minus" aria-label="Decrease line">−</button><input id="num" type="number" min="0" step="0.5" aria-label="Exact line"><button id="plus" aria-label="Increase line">+</button></div>
+<input type="range" id="line" aria-label="Prop threshold" step="0.5">
+<div id="rates"></div><div id="offer"></div></section></div>
+<section id="log"></section>
+</div>
+<footer>StatRelay · Dec 27, 2026 snapshot · Selected prices from BettingView, BenjiStakes, DraftKings Network and LunoSport across regions. Game logs from StatMuse and Statz.ai. Coverage and latest match dates vary by player. No live feed or wagers.</footer>
+</main>
+<dialog id="shops"><h2>Favorite sportsbooks</h2><p>Only show prices from selected books. Leave all unselected to see every book. Existing picks stay on your slip.</p><div id="bookGrid"></div><div class="row"><button id="resetBooks">Show all</button><button id="applyBooks" class="action">Apply</button></div></dialog><dialog id="drawer"><div class="row"><h2>My parlay</h2><button id="close" aria-label="Close">×</button></div><div id="slip"></div></dialog>
+<script src="snapshot.js"></script><script src="data.js"></script><script src="markets.js"></script><script src="football.js"></script><script src="v6.js"></script></body></html>
